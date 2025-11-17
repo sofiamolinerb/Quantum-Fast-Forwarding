@@ -1,2 +1,2 @@
 # Quantum-Fast-Forwarding
-This Gitbun will add simulations forQuantum Fast Forwardig of option pricing algorihtms
+Classical and Quantum simulations to perform option pricing with Quantum Fast Forwarding
